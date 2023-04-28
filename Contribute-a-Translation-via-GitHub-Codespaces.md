@@ -2,7 +2,7 @@
 
 This page describes how to contribute a translation to a [brdgm.me](https://brdgm.me/) Solo Helper Application. It uses the [Ark Nova Solo Helper](https://github.com/brdgm/ark-nova-solo-helper) as example, but works for all applications found in [GitHub](https://github.com/brdgm).
 
-This page describes an advanced approach using GitHub Codespaces, which allows you to prepare a translation, test it in the running applications and then provide a pull request to contribute it back to the main code base. All this works in your browser.
+This page describes an advanced approach using GitHub Codespaces, which allows you to prepare a translation, test it in the running application and then provide a pull request to contribute it back to the main code base. All this works in your browser.
 
 ## Create GitHub Account
 
