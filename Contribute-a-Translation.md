@@ -8,4 +8,4 @@ This page describes the simplest approach which allows you to provide a translat
 
 If you do not have a GitHub account, go to https://github.com and create one via "Sign Up" - it's free!
 
-![github-signup](https://user-images.githubusercontent.com/5614031/235094209-b5e8b6b0-9ac4-4b6b-a8f7-9a26d395ad81.png)
+![github-signup](https://user-images.githubusercontent.com/5614031/235095196-aeb14948-a736-4a44-9096-24c032babd41.png)
