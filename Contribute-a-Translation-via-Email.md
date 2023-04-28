@@ -14,7 +14,7 @@ The English Master file for Ark Nova is located at https://github.com/brdgm/ark-
 
 Download the master file via the "Raw" button. Save it with the 2-letter [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) of the target language (e.g. "fr.json" for french).
 
-<img src="https://user-images.githubusercontent.com/5614031/235171083-ea0211d8-5dea-46a7-b654-a3da6bb02d15.png" width="800">
+![github-download-raw-file](https://user-images.githubusercontent.com/5614031/235171083-ea0211d8-5dea-46a7-b654-a3da6bb02d15.png)
 
 ## Translate the file
 
