@@ -1,1 +1,1 @@
-Welcome to the brdgm.github.io wiki!
+Welcome to the [brdgm.me](https://brdgm.me/) wiki!
