@@ -4,3 +4,24 @@ This page describes how to contribute a translation to a brdgm.me Solo Helper Ap
 
 This page describes the simplest approach by sending the translation via Email.
 
+## Identify the English master file
+
+Each Solo Helper Application has an English master file located inside the code repository at `src/locales/en.json`. You find all GitHub repositories of the applications at https://github.com/brdgm.
+
+The English Master file for Ark Nova is located at https://github.com/brdgm/ark-nova-solo-helper/blob/develop/src/locales/en.json
+
+## Download the master file
+
+Download the master file via the "Raw" button. Save it with the 2-letter [ISO 639-1 language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) of the target language (e.g. "fr.json" for french).
+
+<img src="https://user-images.githubusercontent.com/5614031/235171083-ea0211d8-5dea-46a7-b654-a3da6bb02d15.png" width="800">
+
+## Translate the file
+
+Translate all strings in the JSON file into the target language.
+
+See [JSON Translation File Semantics](https://github.com/brdgm/brdgm.github.io/wiki/JSON-Translation-File-Semantics) for details on the conventions used in the file.
+
+## Send translation via E-Mail
+
+Send the completed translation to the E-Mail provided here: https://brdgm.me/imprint.html
