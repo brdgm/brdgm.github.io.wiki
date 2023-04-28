@@ -2,7 +2,7 @@
 
 This page describes how to contribute a translation to a brdgm.me Solo Helper Application. It uses https://github.com/brdgm/ark-nova-solo-helper as example, but works for all applications found in https://github.com/brdgm.
 
-This page describes the simplest approach by sending the translation via Email.
+This page describes the simplest approach by sending the translation via email.
 
 ## Identify the English master file
 
@@ -22,6 +22,6 @@ Translate all strings in the JSON file into the target language.
 
 See [JSON Translation File Semantics](https://github.com/brdgm/brdgm.github.io/wiki/JSON-Translation-File-Semantics) for details on the conventions used in the file.
 
-## Send translation via E-Mail
+## Send translation via Email
 
-Send the completed translation to the E-Mail provided here: https://brdgm.me/imprint.html
+Send the completed translation to the email address provided here: https://brdgm.me/imprint.html
