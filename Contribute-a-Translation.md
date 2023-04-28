@@ -10,6 +10,6 @@ You have three options to provide translations:
 
 1. [Contribute a Translation via E Mail](https://github.com/brdgm/brdgm.github.io/wiki/Contribute-a-Translation-via-E-Mail)
 2. [Contribute a Translation via GitHub](https://github.com/brdgm/brdgm.github.io/wiki/Contribute-a-Translation-via-GitHub)
-3. [https://github.com/brdgm/brdgm.github.io/wiki/Contribute-a-Translation-via-GitHub-Codespaces](https://github.com/brdgm/brdgm.github.io/wiki/Contribute-a-Translation-via-GitHub-Codespaces)
+3. [Contribute a Translation via GitHub Codespaces](https://github.com/brdgm/brdgm.github.io/wiki/Contribute-a-Translation-via-GitHub-Codespaces)
 
 We prefer option 2 or 3, but use whatever option you feel most confident with.
