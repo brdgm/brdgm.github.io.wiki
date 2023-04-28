@@ -8,7 +8,7 @@ All the brdgm.me Applications are Open Source and free-to-use for everyone. Howe
 
 You have three options to provide translations:
 
-1. [Contribute a Translation via E Mail](https://github.com/brdgm/brdgm.github.io/wiki/Contribute-a-Translation-via-E-Mail)
+1. [Contribute a Translation via Email](https://github.com/brdgm/brdgm.github.io/wiki/Contribute-a-Translation-via-Email)
 2. [Contribute a Translation via GitHub](https://github.com/brdgm/brdgm.github.io/wiki/Contribute-a-Translation-via-GitHub)
 3. [Contribute a Translation via GitHub Codespaces](https://github.com/brdgm/brdgm.github.io/wiki/Contribute-a-Translation-via-GitHub-Codespaces)
 
